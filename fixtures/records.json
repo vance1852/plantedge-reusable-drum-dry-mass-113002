@@ -1,0 +1,109 @@
+{
+  "drums": {
+    "A": {
+      "rev": 2,
+      "liner": "X",
+      "tare": [
+        5,
+        6
+      ]
+    },
+    "B": {
+      "rev": 1,
+      "liner": "Y",
+      "tare": [
+        4,
+        5
+      ]
+    }
+  },
+  "orders": [
+    {
+      "id": "Q",
+      "liner": "X",
+      "maxResidue": 1
+    },
+    {
+      "id": "R",
+      "liner": "Y",
+      "maxResidue": 0
+    }
+  ],
+  "workstations": {
+    "S": {
+      "types": [
+        "X"
+      ],
+      "slots": 1
+    },
+    "W": {
+      "types": [
+        "X",
+        "Y"
+      ],
+      "slots": 1
+    }
+  },
+  "events": [
+    {
+      "device": "scale",
+      "kind": "total",
+      "cycle": 2,
+      "drums": [
+        "A",
+        "B"
+      ],
+      "gross": [
+        12,
+        13
+      ]
+    },
+    {
+      "device": "A",
+      "kind": "liner-read",
+      "rev": 2,
+      "liner": "X"
+    },
+    {
+      "device": "weight-B",
+      "kind": "gross",
+      "cycle": 2,
+      "drum": "B",
+      "gross": [
+        5,
+        5
+      ]
+    },
+    {
+      "device": "W",
+      "kind": "received",
+      "drum": "A",
+      "rev": 2
+    },
+    {
+      "device": "W",
+      "kind": "drain",
+      "drum": "A",
+      "rev": 2,
+      "residue": [
+        2,
+        2
+      ]
+    },
+    {
+      "device": "W",
+      "kind": "arrived",
+      "drum": "A",
+      "rev": 2,
+      "intake": "w-1"
+    },
+    {
+      "device": "S",
+      "kind": "arrived",
+      "drum": "A",
+      "rev": 1,
+      "intake": "s-0",
+      "receivedLate": true
+    }
+  ]
+}
