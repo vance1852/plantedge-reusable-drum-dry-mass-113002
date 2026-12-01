@@ -1,0 +1,18 @@
+{
+  "name": "return-drum-reconcile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "共用周转桶净空凭据与跨点剩余物料退收：称台/桶标签/内胆扫描接入实际退收业务",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "board": "node src/lead.mjs board",
+    "demo": "node src/lead.mjs demo",
+    "serve": "node src/server.mjs",
+    "replay-wire": "node src/lead.mjs replay-wire"
+  },
+  "license": "UNLICENSED"
+}
